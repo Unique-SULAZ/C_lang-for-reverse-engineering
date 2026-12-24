@@ -3,7 +3,7 @@
 <p>**C syntax and semantics from a reverse engineer's POV.**
 **What each construct compiles to and why it matters when reading a binary.**</p>
 
-
+[GET_STARTED](https://github.com/Unique-SULAZ/C_lang-for-reverse-engineering/tree/master/GETTING_STARTED)
 
 
 
